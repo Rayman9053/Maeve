@@ -1,8 +1,0 @@
-{
-  "name": "clawd-dj-live",
-  "version": "0.1.0",
-  "description": "Pixel Clawd in a mirrored visor and headphones, playing a DJ set behind a neon booth at a synthwave club at night, drawn live on your graphics card: a striped sun going down behind the decks, city towers with their windows lit, slow lasers, a grid floor running toward you and a crowd bobbing to the beat. The records spin, the levels dance, notes drift up, and every eight beats Clawd throws a claw in the air; a press anywhere makes it throw both up. With quiet sound you can turn on. An unofficial fan theme, not made by or affiliated with Anthropic.",
-  "author": { "name": "Maeve" },
-  "license": "MIT",
-  "keywords": ["theme", "backdrop", "clawd", "fan-theme", "pixel-art", "dj", "synthwave", "live"]
-}
