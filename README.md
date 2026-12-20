@@ -50,6 +50,7 @@ python3 scripts/build.py             # needs Node 18+ (npx) for the HTML; use --
 | `scripts/audit_stats.py` | Parses the legacy markdown format and prints audit stats. |
 | `scripts/taxonomy_lib.py` | Shared loader, walker and stats. |
 | `mods/` | Five Claude Code mods (next steps, cache keeper, recording mode, goal meter, collision guard). Not part of the taxonomy build. See `mods/README.md`. |
+| `themes/clawd-dj-live/` | A live Claude Code desktop theme: pixel Clawd playing a DJ set at a synthwave club. Not part of the taxonomy build. See its README. |
 
 ## Node schema
 
