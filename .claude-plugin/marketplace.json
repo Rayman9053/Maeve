@@ -1,0 +1,12 @@
+{
+  "name": "maeve",
+  "owner": { "name": "Maeve" },
+  "metadata": { "description": "Claude Code plugins kept in the Maeve repository." },
+  "plugins": [
+    {
+      "name": "clawd-dj-live",
+      "source": "./themes/clawd-dj-live",
+      "description": "An unofficial fan theme: pixel Clawd in a mirrored visor and headphones, playing a DJ set at a synthwave club at night."
+    }
+  ]
+}
